@@ -11,13 +11,6 @@ FEATURES = [
 NOISE_COLUMNS = ["label_print_batch", "scanner_build_no", "tape_roll_no", "sticker_serial_mod", "shelf_slot_no"]
 
 
-# Random bookkeeping columns (still required as features).
-NOISE_COLUMNS = [
-    "label_print_batch", "scanner_build_no", "tape_roll_no",
-    "sticker_serial_mod", "shelf_slot_no"
-]
-
-
 # Columns whose missing values will be filled using medians.
 MEDIAN_COLUMNS = [
     "distance_km",

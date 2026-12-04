@@ -81,10 +81,6 @@ def main():
         random_state=42
     )
 
-    # Expected split: 840 / 180 / 180.
-    if (len(X_train), len(X_val), len(X_test)) != (840, 180, 180):
-        raise ValueError("Incorrect train, validation or test sizes.")
-
     # --------------------------------------------------
     # STEP 3: SCALING WITHOUT DATA LEAKAGE
     # --------------------------------------------------

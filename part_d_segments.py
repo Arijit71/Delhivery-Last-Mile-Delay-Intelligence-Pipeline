@@ -42,9 +42,6 @@ def main():
 
     ).reset_index()
 
-    # Keep hubs in ascending order.
-    hub_profile = hub_profile.sort_values("hub_id").reset_index(drop=True)
-
     # Save hub profiles.
     hub_profile.to_csv(
         OUTPUT_FOLDER / "hub_profile.csv",

@@ -13,13 +13,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import RandomForestClassifier
 
-from sklearn.metrics import (
-    confusion_matrix,
-    accuracy_score,
-    precision_score,
-    recall_score,
-    f1_score
-)
+from sklearn.metrics import confusion_matrix, accuracy_score, precision_score, recall_score, f1_score
+
 
 from src.shipment_prep import FEATURES, NOISE_COLUMNS
 
@@ -37,7 +32,7 @@ def calculate_metrics(actual, predicted):
         actual,
         predicted,
         labels=[0, 1]
-    ).ravel()
+    ).flatten()
 
     return {
         "TN": tn,
